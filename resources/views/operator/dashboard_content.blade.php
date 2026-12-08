@@ -245,7 +245,7 @@
                                                 type="search"
                                                 name="nama_perusahaan"
                                                 id="nama_perusahaan_search"
-                                                class="form-control"
+                                                class="form-control form-control-lg"
                                                 value="{{ request('nama_perusahaan') }}"
                                                 placeholder="Masukkan nama perusahaan"
                                             >

@@ -74,7 +74,7 @@
                             <div class="input-group" style="max-width: 985px;">
                                 <input name="template" type="file" class="form-control" id="inputGroupFile04" accept=".xlsx,.xls" required aria-describedby="inpuGrupFileAddon04" aria-label="Upload Template">
                                 <button class="btn btn-outline-success btn-md" type="submit" id="inpuGrupFileAddon04">Upload</button>&nbsp;
-                                <a href="{{ asset('4. Kecelakaan_Template_PlatNomor.xlsx') }}?v={{ filemtime(public_path('4. Kecelakaan_Template_PlatNomor.xlsx')) }}" class="btn btn-success btn-md flex-shrink-0" target="_blank"><i class="fas fa-download"></i> &nbsp;Download Template Excel</a>
+                                <a href="{{ asset('4. Kecelakaan_Template.xlsx') }}?v={{ filemtime(public_path('4. Kecelakaan_Template.xlsx')) }}" class="btn btn-success btn-md flex-shrink-0" target="_blank"><i class="fas fa-download"></i> &nbsp;Download Template Excel</a>
                             </div>
                         </div>
                     {!! Form::close() !!}
